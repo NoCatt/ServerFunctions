@@ -1,0 +1,4 @@
+# this machine has no MSVC toolchain, so we build with the windows-gnu
+# toolchain (MinGW linker). see: https://github.com/R2NorthstarTools/rrplug
+[build]
+target = "x86_64-pc-windows-gnu"
